@@ -1,6 +1,8 @@
+def new_string(hello):
+    x = 'these letters are uppercase: '
+    for letter in hello:
+        if letter.isupper():
+            x = x + letter
+    return x
+print(new_string('AppLE'))
 
-for i in range (1,21):
-    if i%2==0:
-        continue
-    print(i)
-        
